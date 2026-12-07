@@ -1,0 +1,20 @@
+{
+  "name": "mozdebug",
+  "package": "mozdebug",
+  "version": "1.0.0",
+  "title": "مكتبة mozdebug — مكتبة mozdebug للغة APL للغة APL",
+  "description": "مكتبة mozdebug للغة APL. كلمات عربية للغة APL تلف حزمة mozdebug.",
+  "entry": "mozdebug_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mozdebug"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mozdebug"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mozdebug"
+}
