@@ -3,7 +3,7 @@
  "package": "mozdebug",
  "version": "1.0.0",
  "title": "مكتبة mozdebug للغة APL",
- "description": "مكتبة mozdebug للغة APL. كلمات عربية للغة APL تلف حزمة mozdebug.",
+ "description": "تشغيل التطبيقات تحت المنقّحات الأصلية بأسماء عربية: وسائط valgrind والمنقّح الافتراضي.",
  "entry": "mozdebug_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
